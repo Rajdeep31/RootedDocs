@@ -1,0 +1,25 @@
+site_name: RootedDocs
+#site_url: https://mydomain.org/mysite
+theme:
+  name: material
+
+  language: en
+
+  font:
+    text: Roboto
+
+
+  palette: 
+    # Palette toggle for light mode
+    - scheme: default
+      toggle:
+        icon: material/lightbulb-outline
+        name: Switch to dark mode
+
+    # Palette toggle for dark mode
+    - scheme: slate
+      primary: blue grey
+      accent: green
+      toggle:
+        icon: material/lightbulb
+        name: Switch to light mode
